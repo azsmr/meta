@@ -24,5 +24,8 @@ CUI: 4492267
 ### `RON` (Ardealul de Nord)
 
 ```
+Asoc Relig A Adventistilor De Ziua Saptea-Mi Sc De Reforma
 RO13BRDE080SV19101880800
+
+SWIFT CODE: BRDEROBU
 ```
